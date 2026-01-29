@@ -1,0 +1,26 @@
+{
+  "bad_utils.py": [
+    "Long Method",
+    "Deep Nesting",
+    "Too Many Parameters"
+  ],
+  "duplicate_logic.py": [
+    "Duplicate Code"
+  ],
+  "dead_code.py": [
+    "Unused Imports",
+    "Dead Code"
+  ],
+  "messyController.js": [
+    "Long Method",
+    "Deep Nesting",
+    "Too Many Parameters"
+  ],
+  "duplicateHelper.js": [
+    "Duplicate Code"
+  ],
+  "GodClass.java": [
+    "Too Many Parameters",
+    "Long Method"
+  ]
+}
